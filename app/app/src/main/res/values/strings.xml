@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarLog</string>
+
+    <!-- Navegación principal -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_vehicles">Vehículos</string>
+    <string name="nav_maintenance">Mantenimientos</string>
+    <string name="nav_documents">Documentos</string>
+    <string name="nav_settings">Configuración</string>
+
+    <string name="placeholder_coming_soon">Próximamente</string>
+
+    <!-- Inicio: dashboard -->
+    <string name="home_attention_title">Requiere atención</string>
+    <string name="home_attention_empty">Todo al día. No hay actividades pendientes ni próximas.</string>
+    <string name="home_empty_vehicles">Agrega un vehículo para empezar a controlar sus mantenimientos.</string>
+
+    <!-- Notificaciones (secciones 16, 17 y 19) -->
+    <string name="notification_channel_name">Mantenimientos y recordatorios</string>
+    <string name="notification_channel_description">Avisos de mantenimientos próximos o pendientes y recordatorios de kilometraje</string>
+    <string name="notification_overdue_title">Mantenimiento pendiente</string>
+    <string name="notification_upcoming_title">%1$s próximo</string>
+    <string name="notification_maintenance_message">%1$s de tu %2$s. %3$s</string>
+    <string name="notification_km_reminder_title">Actualiza el kilometraje</string>
+    <string name="notification_km_reminder_message">Recuerda actualizar el kilometraje de tus vehículos.</string>
+    <string name="notification_document_overdue_title">Documento vencido</string>
+    <string name="notification_document_upcoming_title">%1$s por vencer</string>
+    <string name="notification_document_message">%1$s de tu %2$s. %3$s</string>
+
+    <!-- Configuración -->
+    <string name="settings_section_workspace">Espacio de trabajo</string>
+    <string name="settings_field_workspace_name">Nombre</string>
+    <string name="settings_section_alerts">Alertas de mantenimiento</string>
+    <string name="settings_alerts_hint">Valores por defecto para las actividades del plan que no tienen su propio aviso.</string>
+    <string name="settings_field_pending_repeat">Repetir aviso de pendiente cada (días, 0 para no repetir)</string>
+    <string name="settings_section_km_reminder">Recordatorio de kilometraje</string>
+    <string name="settings_km_reminder_hint">Aplica a todos los vehículos activos. La hora es aproximada.</string>
+    <string name="settings_field_km_reminder_days">Cada cuántos días (0 para desactivar)</string>
+    <string name="settings_field_km_reminder_hour">Hora aproximada (0-23)</string>
+    <string name="settings_notifications_switch">Notificaciones activadas</string>
+    <string name="settings_section_catalogs">Catálogos</string>
+    <string name="settings_catalog_activities">Actividades</string>
+    <string name="settings_catalog_services">Servicios</string>
+    <string name="settings_catalog_parts">Repuestos</string>
+    <string name="settings_catalog_document_types">Tipos de documento</string>
+    <string name="settings_section_account">Cuenta</string>
+    <string name="settings_sign_out_pending_title">¿Cerrar sesión de todos modos?</string>
+    <string name="settings_sign_out_pending_message">Tienes %1$d cambios sin sincronizar. Si cierras sesión ahora, se perderán.</string>
+
+    <!-- Inicio de sesión y preparación del espacio -->
+    <string name="login_tagline">Controla los mantenimientos y documentos de tus vehículos</string>
+    <string name="login_google">Continuar con Google</string>
+    <string name="login_first_time_note">El primer inicio de sesión requiere conexión a Internet.</string>
+
+    <string name="preparing_title">Preparando tu espacio…</string>
+    <string name="preparing_message">Estamos configurando tu cuenta, un momento.</string>
+    <string name="preparing_no_connection">Necesitas conexión a Internet para preparar tu espacio la primera vez.</string>
+
+    <!-- Acciones comunes -->
+    <string name="action_retry">Reintentar</string>
+    <string name="action_sign_out">Cerrar sesión</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_more">Más opciones</string>
+    <string name="action_view_all">Ver todo</string>
+    <string name="action_view_history">Ver historial</string>
+    <string name="action_accept">Aceptar</string>
+    <string name="action_clear">Quitar</string>
+
+    <!-- Estado de sincronización -->
+    <string name="sync_synced">Sincronizado</string>
+    <string name="sync_pending">%1$d pendientes</string>
+    <string name="sync_syncing">Sincronizando…</string>
+    <string name="sync_error">Error de sincronización</string>
+    <string name="sync_offline">Sin conexión</string>
+    <string name="sync_item_pending">Pendiente de sincronizar</string>
+
+    <!-- Errores de formulario -->
+    <string name="error_required">Campo obligatorio</string>
+    <string name="error_invalid">Valor no válido</string>
+    <string name="error_too_long">Demasiado largo</string>
+    <string name="error_out_of_range">Fuera de rango</string>
+    <string name="error_duplicate_plate">Ya tienes un vehículo con esta placa</string>
+    <string name="error_plate_format">Usa letras, números y guion (3 a 10 caracteres)</string>
+
+    <!-- Vehículos: lista -->
+    <string name="vehicles_title">Vehículos</string>
+    <string name="vehicles_add">Agregar vehículo</string>
+    <string name="vehicles_filter_active">Activos</string>
+    <string name="vehicles_filter_sold">Vendidos</string>
+    <string name="vehicles_empty_title">Aún no tienes vehículos</string>
+    <string name="vehicles_empty_message">Agrega tu primer vehículo para empezar a controlar sus mantenimientos y documentos.</string>
+    <string name="vehicles_empty_sold">No tienes vehículos vendidos o dados de baja.</string>
+    <string name="vehicle_sold_label">Vendido</string>
+
+    <!-- Vehículos: formulario -->
+    <string name="vehicle_form_new">Nuevo vehículo</string>
+    <string name="vehicle_form_edit">Editar vehículo</string>
+    <string name="field_plate">Placa</string>
+    <string name="field_brand">Marca</string>
+    <string name="field_model">Modelo</string>
+    <string name="field_year">Año (opcional)</string>
+    <string name="field_fuel">Combustible</string>
+    <string name="field_km">Kilometraje actual</string>
+    <string name="field_km_helper">Se registra como lectura inicial del historial</string>
+    <string name="field_notes">Observaciones (opcional)</string>
+
+    <string name="fuel_gasoline">Gasolina</string>
+    <string name="fuel_diesel">Diésel</string>
+    <string name="fuel_lpg">GLP</string>
+    <string name="fuel_cng">GNV</string>
+    <string name="fuel_hybrid">Híbrido</string>
+    <string name="fuel_electric">Eléctrico</string>
+
+    <!-- Vehículos: detalle -->
+    <string name="vehicle_detail_km">Kilometraje actual</string>
+    <string name="vehicle_update_km">Actualizar kilometraje</string>
+    <string name="vehicle_section_km_history">Historial de kilometraje</string>
+    <string name="vehicle_section_maintenance">Mantenimientos</string>
+    <string name="vehicle_section_plan">Plan de mantenimiento</string>
+    <string name="vehicle_section_documents">Documentos</string>
+    <string name="vehicle_no_readings">Sin lecturas registradas</string>
+    <string name="vehicle_sold_on">Vendido el %1$s</string>
+    <string name="vehicle_mark_sold">Marcar como vendido</string>
+    <string name="vehicle_reactivate">Reactivar</string>
+    <string name="vehicle_delete_title">¿Eliminar vehículo?</string>
+    <string name="vehicle_delete_message">Se ocultará el vehículo junto con su historial de kilometraje, su plan de mantenimiento, todos sus mantenimientos y documentos registrados (con sus imágenes). Esta acción no se puede deshacer desde la aplicación.</string>
+    <string name="vehicle_sold_title">¿Marcar como vendido?</string>
+    <string name="vehicle_sold_message">Se conserva todo su historial, pero dejará de generar alertas y ya no aparecerá entre los vehículos activos. Puedes reactivarlo cuando quieras.</string>
+    <string name="vehicle_not_found">El vehículo ya no existe</string>
+
+    <!-- Kilometraje -->
+    <string name="km_dialog_update_title">Actualizar kilometraje</string>
+    <string name="km_dialog_edit_title">Corregir lectura</string>
+    <string name="km_field_label">Kilometraje</string>
+    <string name="km_error_too_low">No puede ser menor que la lectura anterior (%1$s)</string>
+    <string name="km_error_too_high">No puede ser mayor que una lectura posterior (%1$s)</string>
+    <string name="km_error_invalid">Ingresa un número válido</string>
+    <string name="km_history_title">Historial de kilometraje</string>
+    <string name="km_source_manual">Manual</string>
+    <string name="km_source_maintenance">Mantenimiento</string>
+    <string name="km_source_initial">Inicial</string>
+    <string name="km_reading_delete_action">Eliminar esta lectura</string>
+    <string name="km_reading_delete_title">¿Eliminar esta lectura?</string>
+    <string name="km_reading_delete_message">El kilometraje actual volverá a la lectura anterior.</string>
+    <string name="km_reading_from_maintenance">Generada por un mantenimiento: se corrige desde el mantenimiento.</string>
+    <string name="km_dialog_note">Actualizar el kilometraje no marca ningún mantenimiento como realizado.</string>
+
+    <!-- Plan de mantenimiento -->
+    <string name="plan_title">Plan de mantenimiento</string>
+    <string name="plan_add_activity">Agregar actividad</string>
+    <string name="plan_create_defaults">Crear con valores sugeridos</string>
+    <string name="plan_empty_title">Aún no hay actividades en el plan</string>
+    <string name="plan_empty_message">Indica qué actividades quieres controlar en este vehículo y cada cuánto se realizan. Puedes empezar con los valores sugeridos y ajustarlos después.</string>
+    <string name="plan_view_full">Ver plan completo</string>
+    <string name="plan_configure">Configurar plan</string>
+    <string name="plan_summary_empty">Sin actividades en el plan</string>
+    <string name="plan_summary_more">y %1$d más…</string>
+    <string name="plan_defaults_title">Crear plan con valores sugeridos</string>
+    <string name="plan_defaults_message">Elige las actividades que aplican a este vehículo. Los intervalos sugeridos se pueden cambiar después.</string>
+    <string name="plan_defaults_start_today">Empezar a contar desde hoy</string>
+    <string name="plan_defaults_start_today_hint">Toma el kilometraje y la fecha de hoy como la última vez realizada. Si prefieres indicar cuándo se hizo cada una, déjalo desactivado.</string>
+    <string name="plan_defaults_none_available">No hay más actividades disponibles para agregar.</string>
+    <string name="plan_defaults_confirm">Crear plan</string>
+    <string name="plan_pick_activity_title">Elige una actividad</string>
+    <string name="plan_no_interval">Sin intervalo</string>
+    <string name="plan_inactive">Desactivada</string>
+
+    <string name="plan_status_ok">Al día</string>
+    <string name="plan_status_upcoming">Próximo</string>
+    <string name="plan_status_overdue">Pendiente</string>
+    <string name="plan_status_no_data">Sin datos</string>
+
+    <string name="plan_due_exceeded_km">Superado por %1$s</string>
+    <string name="plan_due_remaining_km">Faltan %1$s</string>
+    <string name="plan_due_today">Vence hoy</string>
+    <string name="plan_due_no_data_hint">Indica cuándo se hizo por última vez</string>
+    <plurals name="plan_due_days_ago">
+        <item quantity="one">Venció hace %d día</item>
+        <item quantity="other">Venció hace %d días</item>
+    </plurals>
+    <plurals name="plan_due_days_left">
+        <item quantity="one">Falta %d día</item>
+        <item quantity="other">Faltan %d días</item>
+    </plurals>
+
+    <string name="plan_every">Cada %1$s</string>
+    <string name="plan_every_first">Cada %1$s o %2$s (lo que ocurra primero)</string>
+    <plurals name="interval_months">
+        <item quantity="one">%d mes</item>
+        <item quantity="other">%d meses</item>
+    </plurals>
+    <plurals name="interval_days">
+        <item quantity="one">%d día</item>
+        <item quantity="other">%d días</item>
+    </plurals>
+
+    <string name="plan_form_new">Agregar al plan</string>
+    <string name="plan_form_edit">Editar actividad</string>
+    <string name="plan_field_activity">Actividad</string>
+    <string name="plan_field_interval_km">Cada (kilómetros)</string>
+    <string name="plan_field_interval_time">Cada (tiempo)</string>
+    <string name="plan_unit_days">Días</string>
+    <string name="plan_unit_months">Meses</string>
+    <string name="plan_interval_hint">Deja ambos vacíos si la actividad no tiene periodicidad (no generará alertas).</string>
+    <string name="plan_rule_title">Cuándo corresponde</string>
+    <string name="plan_rule_first">Lo que ocurra primero</string>
+    <string name="plan_rule_km">Solo por kilometraje</string>
+    <string name="plan_rule_time">Solo por tiempo</string>
+    <string name="plan_alert_title">Aviso anticipado (opcional)</string>
+    <string name="plan_alert_default">Valor por defecto</string>
+    <string name="plan_alert_km_remaining">Km restantes</string>
+    <string name="plan_alert_km_percent">Porcentaje</string>
+    <string name="plan_alert_value_km">Avisar cuando falten (km)</string>
+    <string name="plan_alert_value_percent">Avisar al alcanzar (%)</string>
+    <string name="plan_alert_days">Avisar cuántos días antes (opcional)</string>
+    <string name="plan_baseline_title">Última vez realizada</string>
+    <string name="plan_baseline_hint">Sirve de punto de partida para calcular el próximo vencimiento.</string>
+    <string name="plan_baseline_km">Kilometraje</string>
+    <string name="plan_baseline_date">Fecha</string>
+    <string name="plan_baseline_pick_date">Elegir fecha</string>
+    <string name="plan_baseline_clear">Quitar</string>
+    <string name="plan_baseline_today">Empezar a contar desde hoy</string>
+    <string name="plan_active_switch">Actividad activa</string>
+    <string name="plan_view_activity_history">Ver historial de esta actividad</string>
+    <string name="plan_remove_action">Quitar del plan</string>
+    <string name="plan_remove_title">¿Quitar del plan?</string>
+    <string name="plan_remove_message">Se deja de controlar esta actividad en este vehículo. El historial de mantenimientos no se borra.</string>
+    <string name="plan_error_already_in_plan">Esta actividad ya está en el plan</string>
+    <string name="plan_error_interval_needed">Indica el intervalo</string>
+    <string name="plan_error_baseline_km_high">No puede superar el kilometraje actual</string>
+    <string name="plan_error_baseline_date_future">No puede ser una fecha futura</string>
+
+    <!-- Mantenimientos: tipo -->
+    <string name="maintenance_type_preventive">Preventivo</string>
+    <string name="maintenance_type_corrective">Correctivo</string>
+
+    <!-- Mantenimientos: registro -->
+    <string name="maintenance_register_action">Registrar mantenimiento</string>
+    <string name="maintenance_edit_action">Editar mantenimiento</string>
+    <string name="maintenance_field_type">Tipo de mantenimiento</string>
+    <string name="maintenance_field_date">Fecha</string>
+    <string name="maintenance_field_km">Kilometraje</string>
+    <string name="maintenance_field_service">Servicio</string>
+    <string name="maintenance_service_none">Sin plantilla de servicio</string>
+    <string name="maintenance_pick_service_title">Elegir servicio</string>
+    <string name="maintenance_field_description">Descripción / observaciones</string>
+    <string name="maintenance_field_reason">Motivo</string>
+    <string name="maintenance_field_work_done">Trabajo realizado</string>
+    <string name="maintenance_error_date_future">No puede ser una fecha futura</string>
+
+    <string name="maintenance_section_activities">Actividades</string>
+    <string name="maintenance_mark_all">Marcar todas</string>
+    <string name="maintenance_add_activity">Agregar actividad</string>
+    <string name="maintenance_remove_activity">Quitar</string>
+    <string name="maintenance_no_activities">Sin actividades. Si eliges un servicio, se cargan aquí.</string>
+    <string name="maintenance_pick_activity_title">Elegir actividad</string>
+    <string name="maintenance_new_activity_label">Nueva actividad</string>
+    <string name="maintenance_create_and_add">Crear y agregar</string>
+    <string name="maintenance_no_more_activities">No hay más actividades del maestro para agregar.</string>
+
+    <string name="maintenance_section_parts">Repuestos</string>
+    <string name="maintenance_add_part">Agregar repuesto</string>
+    <string name="maintenance_field_part_name">Nombre del repuesto</string>
+    <string name="maintenance_field_part_quantity">Cantidad</string>
+    <string name="maintenance_field_part_price">Precio unitario</string>
+    <string name="maintenance_field_part_brand">Marca</string>
+    <string name="maintenance_field_part_notes">Notas</string>
+    <string name="maintenance_remove_part">Quitar repuesto</string>
+
+    <string name="maintenance_section_place">Lugar del mantenimiento</string>
+    <string name="maintenance_field_place">Taller / Lugar</string>
+    <string name="maintenance_field_district">Distrito</string>
+
+    <string name="maintenance_section_costs">Costos</string>
+    <string name="maintenance_field_labor_cost">Mano de obra</string>
+    <string name="maintenance_field_parts_cost">Repuestos</string>
+    <string name="maintenance_field_other_cost">Otros</string>
+    <string name="maintenance_cost_total">Total</string>
+    <string name="maintenance_cost_suggested">Sugerido: %1$s</string>
+    <string name="maintenance_cost_use_suggested">Usar</string>
+
+    <!-- Mantenimientos: historial y detalle -->
+    <string name="maintenance_history_title">Historial de mantenimientos</string>
+    <string name="maintenance_detail_activities">Actividades realizadas</string>
+    <string name="maintenance_detail_no_activities">Sin actividades registradas</string>
+    <string name="maintenance_detail_no_parts">Sin repuestos registrados</string>
+    <string name="maintenance_delete_title">¿Eliminar este mantenimiento?</string>
+    <string name="maintenance_delete_message">Se eliminará junto con su lectura de kilometraje. Los vencimientos se recalculan automáticamente. Esta acción no se puede deshacer desde la aplicación.</string>
+    <string name="activity_history_empty">Sin mantenimientos registrados para esta actividad</string>
+
+    <string name="vehicle_no_maintenance">Sin mantenimientos registrados</string>
+
+    <!-- Mantenimientos: historial global (sección 21) -->
+    <string name="maintenance_filter_vehicle_all">Todos los vehículos</string>
+    <string name="maintenance_filter_type_all">Todos</string>
+    <string name="maintenance_list_empty">Sin mantenimientos registrados</string>
+    <string name="maintenance_list_empty_filtered">No hay mantenimientos con este filtro</string>
+    <string name="maintenance_pick_vehicle_title">¿A qué vehículo?</string>
+    <string name="maintenance_no_vehicles_to_register">Registra un vehículo primero para poder registrar un mantenimiento</string>
+
+    <!-- Documentos (sección 18 y 21) -->
+    <string name="document_register_action">Registrar documento</string>
+    <string name="document_edit_action">Editar documento</string>
+    <string name="document_renew_action">Renovar</string>
+    <string name="document_delete_title">¿Eliminar este documento?</string>
+    <string name="document_delete_message">Se eliminará junto con sus archivos. Esta acción no se puede deshacer desde la aplicación.</string>
+    <string name="document_field_type">Tipo de documento</string>
+    <string name="document_pick_type_title">Elegir tipo de documento</string>
+    <string name="document_field_number">Número de documento (opcional)</string>
+    <string name="document_field_issue_date">Fecha de emisión</string>
+    <string name="document_field_expiry_date">Fecha de vencimiento</string>
+    <string name="document_no_expiry_hint">Este tipo de documento no vence</string>
+    <string name="document_field_notes">Observaciones</string>
+    <string name="document_filter_vehicle_all">Todos los vehículos</string>
+    <string name="document_filter_type_all">Todos los tipos</string>
+    <string name="document_filter_historical">Ver históricos</string>
+    <string name="document_list_empty">Sin documentos registrados</string>
+    <string name="document_list_empty_filtered">No hay documentos con este filtro</string>
+    <string name="document_pick_vehicle_title">¿A qué vehículo?</string>
+    <string name="document_no_vehicles_to_register">Registra un vehículo primero para poder registrar un documento</string>
+    <string name="document_status_overdue">Vencido</string>
+    <string name="document_status_upcoming">Vence pronto</string>
+    <string name="document_status_ok">Vigente</string>
+    <string name="document_status_no_expiry">No vence</string>
+    <string name="document_historical_badge">Histórico</string>
+    <string name="document_renew_title">Renovar documento</string>
+    <string name="document_images_section">Imágenes</string>
+    <string name="document_images_hint">Por ejemplo, el código QR del SOAT o la tarjeta de propiedad. Hasta 3 imágenes.</string>
+    <string name="document_images_add_action">Agregar imagen</string>
+    <string name="document_images_limit_title">Límite de imágenes</string>
+    <string name="document_images_limit_message">Cada documento admite hasta %1$d imágenes. Elimina una para agregar otra.</string>
+
+    <!-- Imágenes adjuntas a un mantenimiento (sección 9) -->
+    <string name="maintenance_images_section">Imágenes</string>
+    <string name="maintenance_images_hint">Por ejemplo, la boleta o una foto del repuesto. Hasta 3 imágenes.</string>
+    <string name="maintenance_images_limit_message">Cada mantenimiento admite hasta %1$d imágenes. Elimina una para agregar otra.</string>
+    <string name="document_vehicle_summary_empty">Sin documentos registrados</string>
+    <string name="document_vehicle_summary_action">Ver documentos</string>
+
+    <!-- Catálogos administrables (sección 21) -->
+    <string name="catalog_add_action">Agregar</string>
+    <string name="catalog_field_name">Nombre</string>
+    <string name="catalog_field_active">Activo</string>
+    <string name="catalog_add_activity_title">Nueva actividad</string>
+    <string name="catalog_edit_activity_title">Editar actividad</string>
+    <string name="catalog_field_code">Código</string>
+    <string name="catalog_field_brand">Marca</string>
+    <string name="catalog_add_part_title">Nuevo repuesto</string>
+    <string name="catalog_edit_part_title">Editar repuesto</string>
+    <string name="catalog_document_type_has_expiry">Este tipo vence</string>
+    <string name="catalog_document_type_alert_days">Días de anticipación (separados por coma)</string>
+    <string name="catalog_document_type_alert_days_hint">Por ejemplo: 30,15,7,1</string>
+    <string name="catalog_document_type_expiry_summary">Vence · Avisa: %1$s</string>
+    <string name="catalog_add_document_type_title">Nuevo tipo de documento</string>
+    <string name="catalog_edit_document_type_title">Editar tipo de documento</string>
+    <string name="catalog_add_service_title">Nuevo servicio</string>
+    <string name="catalog_edit_service_title">Editar servicio</string>
+    <string name="catalog_service_activities_label">Actividades de la plantilla</string>
+    <string name="catalog_service_activity_count_one">1 actividad</string>
+    <string name="catalog_service_activity_count_other">%1$d actividades</string>
+</resources>

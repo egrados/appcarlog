@@ -1,0 +1,18 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firma de la aplicación: NUNCA subir al repositorio
+*.jks
+*.keystore
+keystore.properties
+
+# Credenciales locales
+secrets.properties

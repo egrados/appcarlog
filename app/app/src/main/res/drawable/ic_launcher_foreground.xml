@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono provisional: silueta simple de un auto. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cabina -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,46 L44,34 L64,34 L70,46 Z" />
+    <!-- Carrocería -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,46 L78,46 A4,4 0 0 1 82,50 L82,64 L26,64 L26,50 A4,4 0 0 1 30,46 Z" />
+    <!-- Ruedas -->
+    <path
+        android:fillColor="#1F5FA8"
+        android:pathData="M34,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0" />
+    <path
+        android:fillColor="#1F5FA8"
+        android:pathData="M62,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0" />
+</vector>
